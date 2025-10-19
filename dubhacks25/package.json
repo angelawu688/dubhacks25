@@ -1,0 +1,32 @@
+{
+  "name": "dubhacks25",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:next\" \"npm run dev:flask\"",
+    "dev:next": "next dev --turbopack",
+    "dev:flask": "cd .. && PORT=5002 bash start_flask.sh",
+    "build": "next build",
+    "start": "next start",
+    "start:next": "next start",
+    "start:flask": "cd .. && PORT=5002 FLASK_ENV=production bash start_flask.sh",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "next": "15.5.6"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.6",
+    "@eslint/eslintrc": "^3",
+    "concurrently": "^9.1.2"
+  }
+}

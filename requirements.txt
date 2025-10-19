@@ -1,0 +1,39 @@
+# Web scraping and HTTP requests
+requests
+beautifulsoup4
+tenacity
+
+# Environment variables
+python-dotenv
+
+# Computer Vision and Image Processing
+opencv-python==4.8.1.78
+numpy
+Pillow
+pytesseract
+scikit-image
+imutils
+
+# Machine Learning and AI
+elevenlabs
+websockets
+pyaudio
+google-generativeai
+
+# Text processing and fuzzy matching
+fuzzywuzzy
+python-Levenshtein
+
+# GUI - tkinter comes with Python, no need to install via pip
+
+# Data structures and utilities
+# pickle is built-in, no need to install
+
+# Payment processing
+stripe
+
+# Flask API and production server
+flask
+flask-cors
+werkzeug
+gunicorn
